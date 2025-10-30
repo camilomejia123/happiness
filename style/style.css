@@ -1,0 +1,614 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+body{
+    margin: 0;
+    padding: 0;
+}
+nav{
+    display: flex;
+    align-items: center;
+    background-color: rgb(245, 203, 0);
+    padding: 10px 70px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+nav div{
+    display: flex;
+    gap: 45px;
+}
+nav a{
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Open Sans';
+}
+header{
+    display: flex;
+    justify-content: space-around;
+    padding: 100px 100px;
+    gap: 20px;
+    flex-wrap: wrap;
+    align-items: center;
+}   
+header div{
+    max-width: 500px;
+    font-family: 'Open Sans';
+}
+header div button{
+    background-color: rgb(245, 203, 0);
+    border: none;
+    font-size: 20px;
+    padding: 10px 30px;
+    margin-top: 20px;
+    font-weight: bold;
+    font-family: 'open sans';
+}
+header h1{
+    font-size: 120px;
+    margin: 0;
+    font-family: 'Bebas Neue';
+    font-weight: normal;
+    line-height: 0.8;
+}
+.section-one {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e8e8e8;
+    padding: 60px 80px;
+    width: 80%;
+    max-width: 1200px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    position: relative; 
+    z-index: 2;
+    left: 15%;
+}
+
+.section-one .text {
+    max-width: 350px;
+}
+
+.section-one .text h3 {
+    color: #f5cb00;
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 90px;
+    line-height: 1;
+    margin-bottom: 15px;
+    font-weight: lighter;
+}
+
+.section-one .text p {
+    color: #000;
+    font-size: 18px;
+    font-family: 'Open Sans', 'sans-serif';
+    line-height: 1.6;
+    margin-bottom: 15px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+.section-one .text a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    font-family: 'Open Sans';
+}
+.section-one .image{
+    gap: 50px;
+}
+.section-two {
+    display: flex;
+    align-items: center;
+    padding: 200px 200px;
+    background-color: #f5cb00;
+    position: relative;
+    top: -100px;
+}
+
+.section-two .text {
+    max-width: 600px;
+    font-family: 'Open Sans', sans-serif;
+    align-self: start;
+    align-items: center;
+}
+
+.section-two .text h2 {
+    font-size: 90px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: lighter;
+    color: #000;
+    line-height: 1;
+    margin: 0;
+    width: 600px;
+}
+
+.section-two .text p {
+    font-size: 16px;
+    color: #000;
+    margin-bottom: 30px;
+    line-height: 1.5;
+    max-width: 500px;
+}
+
+.section-two .text button {
+    background-color: #000;
+    color: #fff;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 12px 28px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.section-two .image img {
+    max-width: 1300px;
+    height: auto;
+    display: block;
+    padding-top: 150px;
+}
+.section-three{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 80px;
+    flex-wrap: wrap;
+}
+.section-three .box{
+    display: flex;
+    margin: 20px;
+    max-width: 2000px;
+    font-family: 'Open Sans';
+    background-color: #e8e8e8;
+    box-shadow: 0px 0px 25px rgba(0,0,0.1);
+}
+.section-three .box h3{
+    font-size: 70px;
+    color: #f5cb00;
+    margin: 0;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: lighter;
+}
+.section-three .box p{
+    font-size: 16px;
+    line-height: 1.5;
+    width: 400px;
+    margin-bottom: 40px;
+}
+.section-three .box button{
+    background-color: #000000;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    padding: 10px 30px;
+    font-weight: bold;
+    font-family: 'open sans';
+}
+.section-three .box .text-1{
+    max-width: 500px; 
+    padding: 40px 40px;
+}
+.section-three .box .text-1 img{
+    max-width: 100%;
+    margin-top: 60px;
+}
+.section-three .box .image-1 img{
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+.about{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #000;
+}
+.about .text-about{
+    max-width: 700px;
+    font-family: 'Open Sans';
+    justify-content: center;
+    color: aliceblue;
+}
+.about .text-about h2{
+    font-size: 60px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: lighter;
+    margin-bottom: 20px;
+    color: #f5cb00;
+}
+.about .image-about button{
+    background-color: #f5cb00;
+    border: none;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    color: #000000;
+    font-size: 18px;
+    padding: 10px 35px;
+    font-weight: bold;
+    font-family: 'open sans';
+}
+.team{
+    display: flex;
+    justify-content: center;
+    padding: 100px 100px;
+}
+.text-team{
+    max-width: 500px;
+    font-family: 'Open Sans';
+    padding: 100px 100px;
+}
+.text-team h2{
+    font-size: 90px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: lighter;
+    margin-bottom: 20px;
+}
+.text-team p{
+    font-size: 16px;
+    line-height: 1.5;
+}
+.team .text-team button{
+    background-color: #f5cb00;
+    border: none;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    color: #000000;
+    font-size: 18px;
+    padding: 10px 35px;
+    font-weight: bold;
+    font-family: 'open sans';
+}
+.method{
+    display: flex;
+    justify-content: center;
+    padding: 100px;
+    gap: 80px;
+    background-color: #e8e8e8;
+}
+.method .text{
+    max-width: 500px;
+    margin-top: 90px;
+    font-family: 'Open Sans';
+}
+.method .text h2{
+    font-size: 100px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: lighter;
+    line-height: 1;
+    margin-bottom: 20px;
+}
+.method .text button{
+    background-color: #f5cb00;
+    border: none;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    color: #000000;
+    font-size: 18px;
+    padding: 10px 35px;
+    font-weight: bold;
+    font-family: 'open sans';
+}
+.suscribe{
+    display: flex;
+    padding: 100px 100px;
+}
+.form{
+    background-color: black;
+    padding: 50px;
+    color: white;
+    width: 600px;
+    text-align: left;
+    font-size: 18px;
+}
+.form .form-2{
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+    font-family: 'open sans';
+}
+.form .form-2 input{
+    width: 590px;
+    border: none;
+    margin-bottom: 10px;
+    background-color: black;
+    padding: 5px;
+    border: 2px solid white;
+}
+.form .names{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    line-height: 2;
+}
+.form .names-1{
+    display: flex;
+    gap: 270px;
+    font-family: 'open sans';
+}
+.form .names .inputs{
+    display: flex;
+    gap: 25px;
+}
+.form .names input{
+    width: 280px;
+    border: 2px solid white;
+    background-color: black;
+    padding: 5px;
+}
+.message{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+    line-height: 2;
+    height: 130px;
+}
+.form-2 p{
+    font-size: 14px;
+    font-weight: lighter;
+}
+.text-suscribe{
+    max-width: 500px;
+    margin-left: 200px;
+    font-family: 'Open Sans';
+    text-align: left;
+}
+.text-suscribe h2{
+    font-size: 70px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: lighter;
+    color: #f5cb00;
+    margin: 0;
+    line-height: 1;
+}
+.text-suscribe p{
+    font-size: 22px;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+.text-suscribe button{
+    background-color: #000000;
+    border: none;
+    color: #ffffff;
+    font-size: 18px;
+    padding: 10px 40px;
+    font-weight: bold;
+    font-family: 'open sans';
+    margin-top:20px;
+}
+.contact{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 80px 100px;
+    font-family: 'Open Sans';
+    background-color: #f5cb00;
+}
+.contact h3{
+    font-size: 70px;
+    font-family: 'Bebas Neue', sans-serif;
+    font-weight: lighter;
+    margin-bottom: 10px;
+    color: #000;
+    margin: 0;
+}
+.contact p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.contact button{
+    background-color: #000000;
+    border: none;
+    color: #ffffff;
+    font-size: 20px;
+    padding: 15px 50px;
+    font-weight: bold;
+    font-family: 'open sans';
+    margin-top:20px;
+}
+footer{
+    background-color: #000;
+    color: #fff;
+    padding: 50px;
+    font-family: 'Open Sans';
+}
+footer img{
+    max-width: 150px;
+    margin-bottom: 50px;
+}
+footer .listas{
+    display: flex;
+    gap: 100px;
+    flex-wrap: wrap;
+}
+footer .listas ul{
+    list-style: none;
+    padding: 0;
+    font-size: 20px;
+    font-weight: bold;
+    color: #f5cb00;
+}
+footer .redes{
+    margin-top: 15px;
+    display: flex;
+    align-items: end;
+    border-top: 1px solid #fff9f9;
+    padding-top: 15px;
+    color: #f5cb00;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-weight: bold
+}
+footer .redes div{
+    display: flex;
+    gap: 20px;
+    align-items: end;
+    height: 20px;
+    margin-top: 80px;
+}
+footer .redes div img{
+    background-color: #f5cb00;
+}
+@media (max-width: 1279px) {
+    header h1 {
+        font-size: 60px;
+    }
+    header img{
+        max-width: 600px;
+    }
+    .section-one {
+        width: 82.5%;
+        left: 0;
+    }
+    .section-two {
+        padding: 150px 50px;
+        flex-wrap: wrap;
+        text-align: center;
+        justify-content: center;
+    }
+    .section-two .text h2 {
+        font-size: 60px;
+        width: 100%;
+    }
+    .section-three {
+        flex-direction: column;
+        padding: 20px;
+    }
+    .section-three .box {
+        max-width: 90%;
+    }
+    .team {
+        padding: 50px 20px;
+        flex-wrap: wrap;
+    }
+    .method {
+        flex-wrap: wrap;
+        padding: 50px 20px;
+    }
+    .suscribe {
+        flex-direction: column;
+        align-items: center;
+    }
+    .text-suscribe {
+        margin-left: 0;
+        text-align: center;
+        margin-top: 30px;
+        width: 100%;
+    }
+    .contact img{
+        max-width: 100%;
+    }
+}
+@media (max-width: 920px) {
+    .section-one {
+        padding: 40px 68px;
+    }
+    .section-one .text h3 {
+        font-size: 60px;
+    }
+    .section-two .image img {
+        max-width: 100%;
+        height: auto;
+        display: block;
+        padding-top: 50px;
+    }
+    .about .text-about h2{
+        font-size: 40px;
+    }
+    .about img{
+        max-width: 90%;
+        padding: 10px;
+    }
+    .team .text-team{
+        justify-content: center;
+        text-align: center;
+    }
+
+}
+@media (max-width: 768px) {
+    nav {
+        padding: 10px 20px;
+    }
+    nav div {
+        gap: 20px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    nav a {
+        font-size: 16px;
+    }
+    header {
+        padding: 50px 20px;
+        text-align: center;
+    }
+    header img{
+        max-width: 100%;
+        height: auto;
+    }
+    .section-one {
+        padding: 30px 20px;
+        flex-direction: column;
+        text-align: center;
+        width: 91.7%;
+    }
+    .section-three .box .text-1{
+        align-items: center;
+        text-align: center;
+        width: 80%;
+        padding: 20px 20px;
+    }
+    .section-three .box p{
+        width: 100%;
+    }
+    .section-three .box .image-1 img{
+        display: none;
+    }
+    .team {
+        padding: 50px 20px;
+    }   
+    .team .text-team{
+        padding: 20px 20px;
+    }
+    .team img{
+        display: none;
+    }
+    .method {
+        padding: 30px 20px;
+    }
+    .method .text{
+        margin-top: 20px;
+        max-width: 100%;
+    }
+    .method img{
+        max-width: 100%;
+        height: auto;
+    }
+    .suscribe {
+        padding: 30px 20px;
+    }
+    .form {
+        width: 100%;
+        max-width: 400px;
+    }
+    .form .form-2 input{
+        width: 100%;
+    }
+    .form .form-2 p{
+        width: 100%;
+        padding: 0;
+    }
+}
+@media (max-width: 480px) {
+    .form{
+        width: 80%;
+    }
+    .form .names-1{
+        flex-direction: column;
+        gap: 0;
+    }
+    .form .names input{
+        width: 100%;
+    }
+}
